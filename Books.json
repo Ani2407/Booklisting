@@ -1,0 +1,84 @@
+[{
+    "id":1,
+    "title":"The Night Circus",
+    "author":"Erin Morgenstern",
+    "price":56,
+    "rating":4,
+    "category":"Fantasy",
+    "image":"https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1387124618i/9361589.jpg"
+
+},
+{
+    "id":2,
+    "title":"The Silent Patient",
+    "author":"Alex Michaelides",
+    "price":58,
+    "rating":4.2,
+    "category":" Psychological Thriller",
+    "image":"https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1668782119i/40097951.jpg"
+
+},
+{
+    "id":3,
+    "title":"Project Hail Mary",
+    "author":"Andy Weir",
+    "price":68,
+    "rating":4,
+    "category":"Scince fiction",
+    "image":"https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1764703833i/54493401.jpg"
+
+},
+{
+    "id":4,
+    "title":"Educated",
+    "author":"Tara Westover",
+    "price":55,
+    "rating":4.5,
+    "category":"Biography",
+    "image":"https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1774287363i/35133922.jpg"
+
+},
+
+{
+    "id":5,
+    "title":"The Midnight Library",
+    "author":"Matt Haig",
+    "price":78,
+    "rating":4.3,
+    "category":"Philosophy",
+    "image":"https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1602190253i/52578297.jpg"
+
+},
+
+{
+    "id":6,
+    "title":"Where the Crawdads Sing",
+    "author":"Delia Owens",
+    "price":66,
+    "rating":4,
+    "category":"Mystery",
+    "image":"https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR31qWzCSVagHKK3wyrhDgjBbhwRmmqYzuLZ-GmBwq2VTPUwICp"
+
+},
+
+{
+    "id":7,
+    "title":"Atomic Habits",
+    "author":"James Clear",
+    "price":92,
+    "rating":4.7,
+    "category":"Personal Development",
+    "image":"https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1655988385i/40121378.jpg"
+
+},
+{
+    "id":8,
+    "title":"Dune",
+    "author":"Frank Herbert",
+    "price":79,
+    "rating":4.2,
+    "category":"Epic Fantasy",
+    "image":"https://images-na.ssl-images-amazon.com/images/S/compressed.photo.goodreads.com/books/1555447414i/44767458.jpg"
+
+}
+]
